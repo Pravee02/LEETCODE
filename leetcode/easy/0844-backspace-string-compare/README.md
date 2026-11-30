@@ -53,9 +53,9 @@ Explanation: s becomes "c" while t becomes "b".
 ## Solution
 
 **Language:** Java  
-**Runtime:** 2 ms (beats 59.92%)  
-**Memory:** 42.8 MB (beats 51.84%)  
-**Submitted:** 2026-11-27T17:55:12.491Z  
+**Runtime:** 2 ms (beats 60.24%)  
+**Memory:** 42.6 MB (beats 55.70%)  
+**Submitted:** 2026-11-30T12:32:19.054Z  
 
 ```java
 class Solution {
