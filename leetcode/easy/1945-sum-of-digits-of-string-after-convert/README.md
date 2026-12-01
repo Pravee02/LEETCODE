@@ -66,9 +66,9 @@ Thus the resulting integer is 6.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 5 ms (beats 19.66%)  
-**Memory:** 43.6 MB (beats 21.76%)  
-**Submitted:** 2026-11-23T10:53:18.343Z  
+**Runtime:** 6 ms (beats 10.28%)  
+**Memory:** 43.8 MB (beats 17.14%)  
+**Submitted:** 2026-12-01T17:28:02.789Z  
 
 ```java
 class Solution {
