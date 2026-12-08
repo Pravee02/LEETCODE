@@ -35,6 +35,8 @@ If all assertions pass, then your solution will be  **accepted**.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -68,8 +70,8 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 42.9 MB (beats 96.65%)  
-**Submitted:** 2026-10-26T09:28:21.009Z  
+**Memory:** 43.1 MB (beats 30.34%)  
+**Submitted:** 2026-12-08T17:48:00.647Z  
 
 ```java
 class Solution {
