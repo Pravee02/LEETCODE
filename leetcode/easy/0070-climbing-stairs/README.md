@@ -45,8 +45,8 @@ Explanation: There are three ways to climb to the top.
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 41.6 MB (beats 49.72%)  
-**Submitted:** 2026-12-02T16:10:16.833Z  
+**Memory:** 41.8 MB (beats 14.53%)  
+**Submitted:** 2026-12-09T17:37:29.684Z  
 
 ```java
 class Solution {
@@ -61,21 +61,36 @@ class Solution {
         // int result = prev + beforePrv;
         // return result;
 
-        if (n < 0) {
-        return 0;
-    }
-    if (n <= 1) {
+    //     if (n < 0) {
+    //     return 0;
+    // }
+    // if (n <= 1) {
+    //     return 1;
+    // }
+    // int[] dp = new int[n + 1];          // dp[i] = ways to reach step i
+    // dp[0] = 1;
+    // dp[1] = 1;
+    // for (int i = 2; i <= n; i++) {
+    //     dp[i] = dp[i - 1] + dp[i - 2];
+    // }
+    // int ways = dp[n];
+    // return ways;
+
+
+    if(n <= 1)
+    {
         return 1;
     }
-    int[] dp = new int[n + 1];          // dp[i] = ways to reach step i
-    dp[0] = 1;
-    dp[1] = 1;
-    for (int i = 2; i <= n; i++) {
-        dp[i] = dp[i - 1] + dp[i - 2];
+    int prev1 = 2;
+    int prev2 = 1;
+    for(int i = 3; i <= n; i++)
+    {
+        int current = prev1 + prev2;
+        prev2 = prev1;
+        prev1 = current;
+        
     }
-    int ways = dp[n];
-    return ways;
-
+    return prev1;
     }
 }
 ```
