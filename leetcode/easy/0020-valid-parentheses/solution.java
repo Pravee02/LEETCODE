@@ -12,7 +12,7 @@ class Solution {
                 stack[top] = ch;
                 continue;
             }
-            if((ch == ')' || ch == '}' || ch == ']' ) && (top == -1))
+            if(top == -1)
             {
                 return false;  
             }
