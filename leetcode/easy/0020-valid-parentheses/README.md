@@ -57,8 +57,8 @@ Java
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 99.90%)  
-**Memory:** 42.2 MB (beats 98.36%)  
-**Submitted:** 2026-12-11T16:36:02.496Z  
+**Memory:** 42.6 MB (beats 83.46%)  
+**Submitted:** 2026-12-11T16:43:53.218Z  
 
 ```java
 class Solution {
@@ -77,8 +77,7 @@ class Solution {
             }
             if((ch == ')' || ch == '}' || ch == ']' ) && (top == -1))
             {
-                return false;
-                
+                return false;  
             }
 
             if((ch == ')' && stack[top] == '(')
