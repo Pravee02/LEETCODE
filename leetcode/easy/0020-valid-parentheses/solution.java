@@ -14,8 +14,7 @@ class Solution {
             }
             if((ch == ')' || ch == '}' || ch == ']' ) && (top == -1))
             {
-                return false;
-                
+                return false;  
             }
 
             if((ch == ')' && stack[top] == '(')
