@@ -39,61 +39,61 @@ Explanation: "leeto" did not occur in "leetcode", so we return -1.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 8 ms (beats 5.21%)  
-**Memory:** 43.1 MB (beats 6.95%)  
-**Submitted:** 2026-12-13T14:37:05.154Z  
+**Runtime:** 3 ms (beats 10.13%)  
+**Memory:** 42.7 MB (beats 22.05%)  
+**Submitted:** 2026-12-13T16:03:18.405Z  
 
 ```java
 class Solution {
     public int strStr(String haystack, String needle) {
-//         int count = 0;
-//         int j = 0;
-//         int index = -1;
-//         for(int i = 0; i < haystack.length();i++)
-//         {
-            
-//             if(haystack.charAt(i) == needle.charAt(j))
-//             {
-              
-//                 if(count == 0)
-//                 {
-//                     index =i;
-//                 }
-
-//                 count++;
-//                 j++;
-
-//                 if(count == needle.length())
-//                 {
-//                     return index;
-//                 }
-//             }
-//             else
-//             {
-//                if (count > 0) {
-//                 i = index;
-//             }
-
-//             count = 0;
-//             j = 0;
-//             }
-//         }
-//         return -1;
-//     }
-// }
-
- haystack = haystack.replaceFirst(needle , "*");
-       for(int i = 0; i < haystack.length();i++)
-       {
-        if(haystack.charAt(i) == '*')
+        int count = 0;
+        int j = 0;
+        int index = -1;
+        for(int i = 0; i < haystack.length();i++)
         {
-            return i;
-        }
-       }
-       return -1;
+            
+            if(haystack.charAt(i) == needle.charAt(j))
+            {
+              
+                if(count == 0)
+                {
+                    index =i;
+                }
 
-     }
+                count++;
+                j++;
+
+                if(count == needle.length())
+                {
+                    return index;
+                }
+            }
+            else
+            {
+               if (count > 0) {
+                i = index;
+            }
+
+            count = 0;
+            j = 0;
+            }
+        }
+        return -1;
+    }
 }
+
+//  haystack = haystack.replaceFirst(needle , "*");
+//        for(int i = 0; i < haystack.length();i++)
+//        {
+//         if(haystack.charAt(i) == '*')
+//         {
+//             return i;
+//         }
+//        }
+//        return -1;
+
+//      }
+// }
 ```
 
 ---
