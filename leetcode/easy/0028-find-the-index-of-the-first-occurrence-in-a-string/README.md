@@ -39,9 +39,9 @@ Explanation: "leeto" did not occur in "leetcode", so we return -1.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 5 ms (beats 5.69%)  
-**Memory:** 42.8 MB (beats 58.35%)  
-**Submitted:** 2026-11-20T04:07:07.142Z  
+**Runtime:** 8 ms (beats 5.21%)  
+**Memory:** 43.1 MB (beats 6.95%)  
+**Submitted:** 2026-12-13T14:37:05.154Z  
 
 ```java
 class Solution {
