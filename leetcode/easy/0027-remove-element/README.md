@@ -70,8 +70,8 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 43.1 MB (beats 30.34%)  
-**Submitted:** 2026-12-08T17:48:00.647Z  
+**Memory:** 42.8 MB (beats 72.41%)  
+**Submitted:** 2026-12-13T16:50:08.083Z  
 
 ```java
 class Solution {
