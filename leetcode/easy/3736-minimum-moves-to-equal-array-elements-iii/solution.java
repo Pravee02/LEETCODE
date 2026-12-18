@@ -9,7 +9,7 @@ class Solution {
         while(i < n)
         {
             
-            moves = moves +  maxVal - nums[i];;
+            moves +=   maxVal - nums[i];
             i++;
         } 
         return moves;
