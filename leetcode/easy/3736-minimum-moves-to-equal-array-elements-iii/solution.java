@@ -5,7 +5,8 @@ class Solution {
         int maxVal = nums[nums.length-1];
         int moves = 0;
         int i = 0;
-        while(nums[i] < maxVal)
+        int n = nums.length;
+        while(i < n)
         {
             
             moves = moves +  maxVal - nums[i];;
