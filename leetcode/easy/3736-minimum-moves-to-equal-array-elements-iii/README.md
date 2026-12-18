@@ -6,56 +6,58 @@
 
 You are given an integer array `nums`.
 
-In one move, you may  **increase**  the value of any single element `nums[i]` by 1.
+In one move, you may **increase** the value of any single element `nums[i]` by 1.
 
-Return the  **minimum total**  number of  **moves**  required so that all elements in `nums` become  **equal**.
+Return the **minimum total** number of **moves** required so that all elements in `nums` become **equal**.
 
  
 
+Original
+Java
  **Example 1:** 
 
- **Input:**  nums = [2,1,3]
+ **Input:** nums = [2,1,3]
 
- **Output:**  3
+ **Output:** 3
 
  **Explanation:** 
 
 To make all elements equal:
 
-- Increase nums[0] = 2 by 1 to make it 3.
-- Increase nums[1] = 1 by 1 to make it 2.
-- Increase nums[1] = 2 by 1 to make it 3.
+- Increase `nums[0] = 2` by 1 to make it 3.
+- Increase `nums[1] = 1` by 1 to make it 2.
+- Increase the updated `nums[1] = 2` by 1 to make it 3.
 
-Now, all elements of `nums` are equal to 3. The minimum total moves is `3`.
+Now, all elements of `nums` are equal to 3. The minimum total moves is 3.
 
  **Example 2:** 
 
- **Input:**  nums = [4,4,5]
+ **Input:** nums = [4,4,5]
 
- **Output:**  2
+ **Output:** 2
 
  **Explanation:** 
 
 To make all elements equal:
 
-- Increase nums[0] = 4 by 1 to make it 5.
-- Increase nums[1] = 4 by 1 to make it 5.
+- Increase `nums[0] = 4` by 1 to make it 5.
+- Increase `nums[1] = 4` by 1 to make it 5.
 
-Now, all elements of `nums` are equal to 5. The minimum total moves is `2`.
+Now, all elements of `nums` are equal to 5. The minimum total moves is 2.
 
  
 
  **Constraints:** 
 
-- 1 <= nums.length <= 100
-- 1 <= nums[i] <= 100
+- `1 <= nums.length <= 100`
+- `1 <= nums[i] <= 100`
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 7 ms (beats 10.17%)  
-**Memory:** 46.1 MB (beats 77.97%)  
-**Submitted:** 2026-11-03T04:51:22.992Z  
+**Runtime:** 8 ms (beats 7.31%)  
+**Memory:** 46.3 MB (beats 7.27%)  
+**Submitted:** 2026-12-18T10:23:43.732Z  
 
 ```java
 import java.util.Arrays;
@@ -64,13 +66,12 @@ class Solution {
         Arrays.sort(nums);
         int maxVal = nums[nums.length-1];
         int moves = 0;
-        for(int i = 0 ; i < nums.length-1; i++)
+        int i = 0;
+        while(nums[i] < maxVal)
         {
-            if(nums[i] < maxVal)
-            {
-             
+            
             moves = moves +  maxVal - nums[i];;
-            }
+            i++;
         } 
         return moves;
     }
