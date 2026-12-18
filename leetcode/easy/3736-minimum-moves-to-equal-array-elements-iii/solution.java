@@ -19,15 +19,14 @@ class Solution {
 int max = 0;
 int moves = 0;
 
-for(int i = 0; i < nums.length; i++)
+for(int num : nums)
 {
-    if(nums[i] > max)
-        max = nums[i];
+    max = Math.max(max,num);
 }
 
-for(int i = 0; i < nums.length; i++)
+for(int num : nums)
 {
-    moves += max - nums[i];
+    moves += max - num;
 }
 return moves;
     }
