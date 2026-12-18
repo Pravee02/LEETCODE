@@ -55,9 +55,9 @@ Now, all elements of `nums` are equal to 5. The minimum total moves is 2.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 6 ms (beats 11.41%)  
-**Memory:** 46.6 MB (beats 7.27%)  
-**Submitted:** 2026-12-18T10:25:28.948Z  
+**Runtime:** 7 ms (beats 7.31%)  
+**Memory:** 46.9 MB (beats 7.27%)  
+**Submitted:** 2026-12-18T10:26:02.242Z  
 
 ```java
 import java.util.Arrays;
@@ -71,7 +71,7 @@ class Solution {
         while(i < n)
         {
             
-            moves = moves +  maxVal - nums[i];;
+            moves +=   maxVal - nums[i];
             i++;
         } 
         return moves;
