@@ -10,6 +10,8 @@ You must write an algorithm with `O(log n)` runtime complexity.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -38,17 +40,17 @@ Output: 4
 
  **Constraints:** 
 
-- 1 <= nums.length <= 104
-- -104 <= nums[i] <= 104
-- nums contains distinct values sorted in ascending order.
-- -104 <= target <= 104
+- `1 <= nums.length <= 104`
+- `-104 <= nums[i] <= 104`
+- `nums` contains **distinct** values sorted in **ascending** order.
+- `-104 <= target <= 104`
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42.6 MB  
-**Submitted:** 2026-10-04T16:24:14.727Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 44.1 MB (beats 61.17%)  
+**Submitted:** 2026-12-21T17:33:15.224Z  
 
 ```java
 class Solution {
@@ -76,7 +78,7 @@ class Solution {
                 right = mid - 1;
             }
         }
-           if(target <= nums[mid] || target ==0 )
+           if(target <= nums[mid]  )
            {
             return mid ;
            }
@@ -84,6 +86,9 @@ class Solution {
            {
             return mid+1 ;
            }
+
+
+
     }
 }
 ```
