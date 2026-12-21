@@ -23,7 +23,7 @@ class Solution {
                 right = mid - 1;
             }
         }
-           if(target <= nums[mid] || target ==0 )
+           if(target <= nums[mid]  )
            {
             return mid ;
            }
@@ -31,5 +31,8 @@ class Solution {
            {
             return mid+1 ;
            }
+
+
+
     }
 }
