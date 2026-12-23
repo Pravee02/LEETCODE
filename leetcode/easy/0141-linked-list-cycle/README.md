@@ -43,20 +43,20 @@ Explanation: There is no cycle in the linked list.
 
  **Constraints:** 
 
-- The number of the nodes in the list is in the range [0, 104].
-- -105 <= Node.val <= 105
-- pos is -1 or a valid index in the linked-list.
+- The number of the nodes in the list is in the range `[0, 104]`.
+- `-105 <= Node.val <= 105`
+- `pos` is `-1` or a **valid index** in the linked-list.
 
  
 
- **Follow up:**  Can you solve it using `O(1)` (i.e. constant) memory?
+ **Follow up:** Can you solve it using `O(1)` (i.e. constant) memory?
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms (beats 12.48%)  
-**Memory:** 46 MB (beats 98.52%)  
-**Submitted:** 2026-10-29T13:06:03.986Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 46.1 MB (beats 81.69%)  
+**Submitted:** 2026-12-23T02:42:59.710Z  
 
 ```java
 /**
