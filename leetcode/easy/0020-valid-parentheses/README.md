@@ -18,47 +18,47 @@ Original
 Java
  **Example 1:** 
 
- **Input:**  s = "()"
+ **Input:** s = "()"
 
- **Output:**  true
+ **Output:** true
 
  **Example 2:** 
 
- **Input:**  s = "()[]{}"
+ **Input:** s = "()[]{}"
 
- **Output:**  true
+ **Output:** true
 
  **Example 3:** 
 
- **Input:**  s = "(]"
+ **Input:** s = "(]"
 
- **Output:**  false
+ **Output:** false
 
  **Example 4:** 
 
- **Input:**  s = "([])"
+ **Input:** s = "([])"
 
- **Output:**  true
+ **Output:** true
 
  **Example 5:** 
 
- **Input:**  s = "([)]"
+ **Input:** s = "([)]"
 
- **Output:**  false
+ **Output:** false
 
  
 
  **Constraints:** 
 
-- 1 <= s.length <= 104
-- s consists of parentheses only '()[]{}'.
+- `1 <= s.length <= 104`
+- `s` consists of parentheses only `'()[]{}'`.
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms (beats 99.90%)  
-**Memory:** 42.3 MB (beats 96.73%)  
-**Submitted:** 2026-12-13T16:17:24.921Z  
+**Runtime:** 1 ms (beats 99.87%)  
+**Memory:** 42.6 MB (beats 69.57%)  
+**Submitted:** 2026-12-25T13:32:17.315Z  
 
 ```java
 class Solution {
