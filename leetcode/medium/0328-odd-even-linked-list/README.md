@@ -40,9 +40,9 @@ Output: [2,3,6,7,1,5,4]
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.9 MB  
-**Submitted:** 2026-12-27T14:03:19.120Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 45.7 MB (beats 82.57%)  
+**Submitted:** 2026-12-27T14:06:01.083Z  
 
 ```java
 /**
@@ -58,10 +58,14 @@ Output: [2,3,6,7,1,5,4]
 class Solution {
     public ListNode oddEvenList(ListNode head) {
         
+        if(head == null || head.next == null)
+        {
+            return head;
+        }
         ListNode oddTemp = head;
         ListNode evenTemp = head.next;
         ListNode even = evenTemp;
-        while( oddTemp.next != null && oddTemp != null)
+        while(  oddTemp != null && oddTemp.next != null && oddTemp.next.next != null)
         {
             oddTemp.next = oddTemp.next.next;
             oddTemp = oddTemp.next;
