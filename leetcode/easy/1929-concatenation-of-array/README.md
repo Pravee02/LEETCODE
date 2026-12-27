@@ -6,12 +6,14 @@
 
 Given an integer array `nums` of length `n`, you want to create an array `ans` of length `2n` where `ans[i] == nums[i]` and `ans[i + n] == nums[i]` for `0 <= i < n` (**0-indexed**).
 
-Specifically, `ans` is the  **concatenation**  of two `nums` arrays.
+Specifically, `ans` is the **concatenation** of two `nums` arrays.
 
-Return  *the array* `ans`.
+Return *the array* `ans`.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -37,16 +39,16 @@ Explanation: The array ans is formed as follows:
 
  **Constraints:** 
 
-- n == nums.length
-- 1 <= n <= 1000
-- 1 <= nums[i] <= 1000
+- `n == nums.length`
+- `1 <= n <= 1000`
+- `1 <= nums[i] <= 1000`
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms (beats 97.43%)  
-**Memory:** 46.9 MB (beats 76.66%)  
-**Submitted:** 2026-10-28T11:43:45.187Z  
+**Runtime:** 1 ms (beats 97.91%)  
+**Memory:** 46.3 MB (beats 90.71%)  
+**Submitted:** 2026-12-27T14:46:10.714Z  
 
 ```java
 class Solution {
@@ -57,11 +59,12 @@ class Solution {
             return null;
         }
         int[] ans = new int[2 * length];
-
+        
         for(int i = 0; i < nums.length; i++)
         {
             ans[i] = nums[i];
             ans[i + length] = nums[i]; 
+            
         }
         return ans;
     }
