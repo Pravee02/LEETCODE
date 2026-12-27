@@ -41,8 +41,8 @@ Output: [2,3,6,7,1,5,4]
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 45.7 MB (beats 82.57%)  
-**Submitted:** 2026-12-27T14:06:01.083Z  
+**Memory:** 46.1 MB (beats 16.67%)  
+**Submitted:** 2026-12-27T14:09:12.730Z  
 
 ```java
 /**
@@ -65,17 +65,18 @@ class Solution {
         ListNode oddTemp = head;
         ListNode evenTemp = head.next;
         ListNode even = evenTemp;
-        while(  oddTemp != null && oddTemp.next != null && oddTemp.next.next != null)
+       // while(  oddTemp != null && oddTemp.next != null && oddTemp.next.next != null)
+        while (evenTemp != null && evenTemp.next != null)
         {
             oddTemp.next = oddTemp.next.next;
             oddTemp = oddTemp.next;
-            if( evenTemp.next != null && evenTemp.next.next != null )
-            {
+            //if( evenTemp.next != null && evenTemp.next.next != null )
+           // {
                 evenTemp.next = evenTemp.next.next;
                 evenTemp = evenTemp.next;
-            }
+            //}
         }
-        evenTemp.next = null;
+       // evenTemp.next = null;
         oddTemp.next = even;
         return head;
     }
