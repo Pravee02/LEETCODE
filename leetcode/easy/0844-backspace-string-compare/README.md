@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given two strings `s` and `t`, return `true`  *if they are equal when both are typed into empty text editors*. `'#'` means a backspace character.
+Given two strings `s` and `t`, return `true` *if they are equal when both are typed into empty text editors*. `'#'` means a backspace character.
 
 Note that after backspacing an empty text, the text will continue empty.
 
@@ -43,19 +43,19 @@ Explanation: s becomes "c" while t becomes "b".
 
  **Constraints:** 
 
-- 1 <= s.length, t.length <= 200
-- s and t only contain lowercase letters and '#' characters.
+- `1 <= s.length, t.length <= 200`
+- `s` and `t` only contain lowercase letters and `'#'` characters.
 
  
 
- **Follow up:**  Can you solve it in `O(n)` time and `O(1)` space?
+ **Follow up:** Can you solve it in `O(n)` time and `O(1)` space?
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 2 ms (beats 60.24%)  
-**Memory:** 42.6 MB (beats 55.70%)  
-**Submitted:** 2026-11-30T12:32:19.054Z  
+**Runtime:** 2 ms (beats 62.53%)  
+**Memory:** 42.7 MB (beats 36.69%)  
+**Submitted:** 2026-12-26T16:11:56.491Z  
 
 ```java
 class Solution {
