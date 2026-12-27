@@ -11,10 +11,14 @@
 class Solution {
     public ListNode oddEvenList(ListNode head) {
         
+        if(head == null || head.next == null)
+        {
+            return head;
+        }
         ListNode oddTemp = head;
         ListNode evenTemp = head.next;
         ListNode even = evenTemp;
-        while( oddTemp.next != null && oddTemp != null)
+        while(  oddTemp != null && oddTemp.next != null && oddTemp.next.next != null)
         {
             oddTemp.next = oddTemp.next.next;
             oddTemp = oddTemp.next;
