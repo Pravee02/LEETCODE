@@ -46,9 +46,9 @@ All elements are distinct.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 18 ms (beats 77.83%)  
-**Memory:** 107.6 MB (beats 59.03%)  
-**Submitted:** 2026-12-27T14:55:46.251Z  
+**Runtime:** 14 ms (beats 92.21%)  
+**Memory:** 108.2 MB (beats 25.26%)  
+**Submitted:** 2026-12-27T14:58:25.186Z  
 
 ```java
 class Solution {
@@ -69,11 +69,12 @@ class Solution {
         HashSet<Integer> hash = new HashSet<>();
         for(int i = 0; i < nums.length; i++)
         {
-            if(hash.contains(nums[i]))
-            {
-                return true;
-            }
-            hash.add(nums[i]);
+            // if(hash.contains(nums[i]))
+            // {
+            //     return true;
+            // }
+            // hash.add(nums[i]);
+            if (!hash.add(nums[i])) return true;
         }
         return false;
     }
