@@ -57,8 +57,8 @@ Java
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 99.87%)  
-**Memory:** 42.6 MB (beats 69.57%)  
-**Submitted:** 2026-12-25T13:32:17.315Z  
+**Memory:** 43 MB (beats 25.86%)  
+**Submitted:** 2026-12-27T10:57:40.286Z  
 
 ```java
 class Solution {
