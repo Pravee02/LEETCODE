@@ -50,9 +50,9 @@ Since an empty string reads the same forward and backward, it is a palindrome.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 5 ms (beats 39.16%)  
-**Memory:** 44.5 MB (beats 37.63%)  
-**Submitted:** 2026-12-22T16:45:51.510Z  
+**Runtime:** 6 ms (beats 34.61%)  
+**Memory:** 44.4 MB (beats 37.53%)  
+**Submitted:** 2026-12-29T02:23:51.992Z  
 
 ```java
 class Solution {
