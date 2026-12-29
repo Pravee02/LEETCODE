@@ -10,6 +10,8 @@ You must write an algorithm with `O(log n)` runtime complexity.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -32,17 +34,17 @@ Explanation: 2 does not exist in nums so return -1
 
  **Constraints:** 
 
-- 1 <= nums.length <= 104
-- -104 < nums[i], target < 104
-- All the integers in nums are unique.
-- nums is sorted in ascending order.
+- `1 <= nums.length <= 104`
+- `-104 < nums[i], target < 104`
+- All the integers in `nums` are **unique**.
+- `nums` is sorted in ascending order.
 
 ## Solution
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 48.6 MB (beats 13.86%)  
-**Submitted:** 2026-10-04T15:55:00.185Z  
+**Memory:** 48.1 MB (beats 5.58%)  
+**Submitted:** 2026-12-29T11:11:34.914Z  
 
 ```java
 class Solution {
