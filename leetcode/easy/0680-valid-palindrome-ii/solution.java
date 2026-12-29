@@ -8,35 +8,69 @@ class Solution {
         {
             return false;
         }
-        boolean result = true;
+        int result = 10;
         int left = 0;
         int right = s.length() - 1;
-        
+        int count = 0;
         while(left < right)
         {
             if(s.charAt(left) != s.charAt(right))
             {
-                result = skip(left,right,s);
+                if(count == 0){
+                    result = skip(left,right,s);
+                    count++;
+                }
+                if(result == -1){
+                    return false;
+                }
+                if(result == 1)
+                {
+                    left++;
+                }
+                if(result == 0)
+                {
+                    right--;
+                }
             }
-            if(!result){
+            if(left == right )
+            {
+                return true;
+            }
+            left++;
+            right--;
+            if(left < right && count != 0 && s.charAt(left) != s.charAt(right))
+            {
+                return false;
+            }
+            result = 10;
+        
+        }
+        return true;
+    }
+
+    public int skip(int left ,int right,String s)
+    {
+        if(isPalindrome(left+1,right,s))
+        {
+            return 1;
+        }
+        else if(isPalindrome(left,right-1,s))
+        {
+            return 0;
+        }
+        return -1;
+    }
+    public boolean isPalindrome(int left,int right,String s)   // new helper
+    {
+        while(left < right)
+        {
+            if(s.charAt(left) != s.charAt(right))
+            {
                 return false;
             }
             left++;
             right--;
         }
         return true;
-    }
-
-    public boolean skip(int left ,int right,String s)
-    {
-        if(s.charAt(left+1) == s.charAt(right))
-        {
-            return true;
-        }
-        else if(s.charAt(left) == s.charAt(right-1))
-        {
-            return true;
-        }
-        return false;
     }
 }
