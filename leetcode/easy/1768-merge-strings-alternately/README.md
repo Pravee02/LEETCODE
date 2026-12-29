@@ -59,8 +59,8 @@ merged: a p b q c d
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 97.85%)  
-**Memory:** 42.4 MB (beats 85.18%)  
-**Submitted:** 2026-12-29T11:04:21.496Z  
+**Memory:** 42.6 MB (beats 44.69%)  
+**Submitted:** 2026-12-29T11:04:35.007Z  
 
 ```java
 class Solution {
@@ -83,8 +83,8 @@ class Solution {
             sb.append(word2.charAt(i));
             i++;
         }
-        String result = sb.toString();
-        return result;
+         
+        return sb.toString();
     }
 }
 ```
