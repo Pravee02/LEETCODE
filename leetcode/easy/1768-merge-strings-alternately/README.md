@@ -60,12 +60,12 @@ merged: a p b q c d
 **Language:** Java  
 **Runtime:** 1 ms (beats 97.85%)  
 **Memory:** 42.4 MB (beats 85.18%)  
-**Submitted:** 2026-12-29T11:03:43.223Z  
+**Submitted:** 2026-12-29T11:04:21.496Z  
 
 ```java
 class Solution {
     public String mergeAlternately(String word1, String word2) {
-        StringBuffer sb = new StringBuffer();
+        StringBuilder sb = new StringBuilder();
         int i = 0;
         while(i < word1.length() && i < word2.length())
         {
