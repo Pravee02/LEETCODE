@@ -1,27 +1,48 @@
 import java.util.*;
 class MyHashSet {
-    ArrayList<Integer> arr;
+    // ArrayList<Integer> arr;
+    
+    // public MyHashSet() {
+    //  arr = new ArrayList<>();
+
+    // }
+    
+    // public void add(int key) {
+    //     if(!(arr.contains(key)))
+    //         arr.add(key);
+    // }
+    
+    // public void remove(int key) {
+    //     if(arr.contains(key))
+    //         arr.remove(Integer.valueOf(key));
+    // }
+    
+    // public boolean contains(int key) {
+    //     if(arr.contains(key))
+    //         return true;
+        
+    //     return false;
+    // }
+// }
+
+    boolean arr[];
     
     public MyHashSet() {
-     arr = new ArrayList<>();
+     arr = new boolean[1_000_001];
 
     }
     
     public void add(int key) {
-        if(!(arr.contains(key)))
-            arr.add(key);
+        arr[key] = true;
     }
     
     public void remove(int key) {
-        if(arr.contains(key))
-            arr.remove(Integer.valueOf(key));
+        arr[key] = false;
     }
     
     public boolean contains(int key) {
-        if(arr.contains(key))
-            return true;
-        
-        return false;
+        return arr[key];
+      
     }
 }
 
