@@ -18,7 +18,7 @@ class Solution {
             sb.append(word2.charAt(i));
             i++;
         }
-        String result = sb.toString();
-        return result;
+         
+        return sb.toString();
     }
 }
