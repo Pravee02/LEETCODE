@@ -39,8 +39,8 @@ Output: ["h","a","n","n","a","H"]
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 99.49%)  
-**Memory:** 47.6 MB (beats 68.72%)  
-**Submitted:** 2026-12-29T02:20:28.986Z  
+**Memory:** 47.8 MB (beats 52.04%)  
+**Submitted:** 2026-12-31T02:26:32.129Z  
 
 ```java
 class Solution {
